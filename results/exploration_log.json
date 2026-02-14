@@ -1,0 +1,4763 @@
+[
+  {
+    "timestamp": "2026-02-14T20:58:13Z",
+    "latency_ms": 1853,
+    "method": "GET",
+    "url": "https://api.concentrate.ai/v1/models/",
+    "request": {},
+    "response_status": 200,
+    "response_body": [
+      {
+        "slug": "gpt-5.2",
+        "aliases": [
+          "gpt-5-2",
+          "chatgpt-5.2",
+          "gpt52"
+        ],
+        "name": "ChatGPT 5.2",
+        "description": "OpenAI's latest and greatest, GPT 5.2 is Open AI's flagship model for coding and agentic tasks across industries",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1.75
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 14
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.175
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-5.1",
+        "aliases": [
+          "gpt-5-1",
+          "chatgpt-5.1",
+          "gpt51"
+        ],
+        "name": "ChatGPT 5.1",
+        "description": "OpenAI's previous flagship model for coding and agentic tasks with configurable reasoning and non-reasoning effort.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1.25
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.125
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-5",
+        "aliases": [
+          "gpt5",
+          "chatgpt-5",
+          "chatgpt5"
+        ],
+        "name": "ChatGPT 5",
+        "description": "OpenAI's former advanced reasoning model with enhanced problem-solving capabilities, deeper understanding, and improved accuracy across complex tasks.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1.25
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.125
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": false,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1.25
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.13
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-5-mini",
+        "aliases": [
+          "gpt5-mini",
+          "chatgpt-5-mini",
+          "gpt-5mini"
+        ],
+        "name": "ChatGPT 5 Mini",
+        "description": "OpenAI's smaller and faster variant of GPT-5, a more cost-efficient version of variant. Great for well-defined tasks and precise prompts.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.35
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 2
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.025
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": false,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-5-nano",
+        "aliases": [
+          "gpt5-nano",
+          "chatgpt-5-nano",
+          "gpt-5nano"
+        ],
+        "name": "ChatGPT 5 Nano",
+        "description": "OpenAI's most cost-effective and efficient model in the GPT-5 series, optimized for speed and affordability. Ideal for straightforward tasks and high-volume applications where latency and cost are critical.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.05
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.4
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.005
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 400000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": false,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "o1",
+        "aliases": [
+          "openai-o1",
+          "gpt-o1"
+        ],
+        "name": "OpenAI o1",
+        "description": "OpenAI's reasoning model designed to think before responding. Uses chain-of-thought reasoning for complex tasks in science, coding, and math.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 60
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 100000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": false,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-4.1",
+        "aliases": [
+          "gpt-4-1",
+          "chatgpt-4.1",
+          "gpt41"
+        ],
+        "name": "ChatGPT 4.1",
+        "description": "OpenAI's improved version of GPT-4, featuring enhanced reasoning capabilities, better contextual understanding, and increased accuracy across a wide range of tasks.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 8
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.5
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 1047576,
+            "max_output_tokens": 32768,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-4.1-mini",
+        "aliases": [
+          "gpt-4-1-mini",
+          "chatgpt-4.1-mini",
+          "gpt41-mini"
+        ],
+        "name": "ChatGPT 4.1 Mini",
+        "description": "OpenAI's balanced small model with a massive 1M token context window. Offers great performance at low cost, beating GPT-4o in many benchmarks.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.4
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 1.6
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.1
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 1047576,
+            "max_output_tokens": 32768,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-4o",
+        "aliases": [
+          "chatgpt-4o",
+          "gpt4o"
+        ],
+        "name": "ChatGPT 4o",
+        "description": "OpenAI multimodal model optimized for speed and efficiency. Capable of processing text, images, and audio with high accuracy at reduced latency and cost compared to GPT-4 Turbo.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2.5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.125
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 16384,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2.5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.125
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 16384,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-4o-mini",
+        "aliases": [
+          "chatgpt-4o-mini",
+          "gpt4o-mini"
+        ],
+        "name": "ChatGPT 4o Mini",
+        "description": "OpenAI's cost-efficient small model. Great for lightweight tasks with fast responses and low cost while maintaining strong capabilities.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "openai": {
+            "provider_slug": "openai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.6
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.075
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 16384,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-oss-120b",
+        "aliases": [
+          "gpt-oss",
+          "openai-gpt-oss-120b"
+        ],
+        "name": "OpenAI gpt-oss 120B",
+        "description": "OpenAI's gpt-oss open weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "huggingface": {
+            "provider_slug": "huggingface",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 65536,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 2.5
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          },
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.35
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.75
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          },
+          "bedrock": {
+            "provider_slug": "bedrock",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.6
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gpt-oss-20b",
+        "aliases": [
+          "gpt-oss-small",
+          "openai-gpt-oss-20b"
+        ],
+        "name": "OpenAI gpt-oss 20B",
+        "description": "OpenAI's smaller open-weight model optimized for lower latency and specialized use-cases. Great for edge deployment and faster responses.",
+        "author": {
+          "slug": "openai",
+          "display_name": "OpenAI"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 32768,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-opus-4-6",
+        "aliases": [
+          "claude-opus-4.6",
+          "opus-4.6",
+          "opus-4-6",
+          "claude-4.6-opus"
+        ],
+        "name": "Claude Opus 4.6",
+        "description": "Anthropics most recent model. Current leasder on agentic coding evaluation Terminal Bench 2.0 and Humanitys Last Exam",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 25
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.5
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 6.25
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 10
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-opus-4-5",
+        "aliases": [
+          "claude-opus-4.5",
+          "opus-4.5",
+          "opus-4-5",
+          "claude-4.5-opus"
+        ],
+        "name": "Claude Opus 4.5",
+        "description": "Anthropics lastest premium model combining maximum intelligence with practical performance",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 25
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.5
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 6.25
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 10
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 25
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.5
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 6.25
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 10
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 14
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-sonnet-4-5",
+        "aliases": [
+          "claude-sonnet-4.5",
+          "sonnet-4.5",
+          "sonnet-4-5",
+          "claude-4.5-sonnet"
+        ],
+        "name": "Claude Sonnet 4.5",
+        "description": "Anthropic's latest Sonnet model featuring exceptional performance on coding, analysis, and instruction following.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 14
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "bedrock": {
+            "provider_slug": "bedrock",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-haiku-4-5",
+        "aliases": [
+          "claude-haiku-4.5",
+          "haiku-4.5",
+          "haiku-4-5",
+          "claude-4.5-haiku"
+        ],
+        "name": "Claude Haiku 4.5",
+        "description": "Anthropics fastest model with near-frontier intelligence, ideal for high-throughput applications",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.1
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 1.25
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 2
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "azure": {
+            "provider_slug": "azure",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.1
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 1.25
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 2
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 14
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-opus-4-1",
+        "aliases": [
+          "claude-opus-4.1",
+          "opus-4.1",
+          "opus-4-1",
+          "claude-4.1-opus"
+        ],
+        "name": "Claude Opus 4.1",
+        "description": "Anthropic's previous flagship model with maximum intelligence. Legacy model - consider using Opus 4.5 for new projects.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 75
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 1.5
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 18.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 30
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-opus-4",
+        "aliases": [
+          "opus-4",
+          "claude-4-opus"
+        ],
+        "name": "Claude Opus 4",
+        "description": "Anthropic's original Opus 4 model. Legacy model - consider using Opus 4.5 for new projects.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 75
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 1.5
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 18.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 30
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-sonnet-4",
+        "aliases": [
+          "sonnet-4",
+          "claude-4-sonnet"
+        ],
+        "name": "Claude Sonnet 4",
+        "description": "Anthropic's balanced model offering excellent performance across coding, analysis, and complex tasks. A great balance of speed, intelligence, and cost.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          },
+          "bedrock": {
+            "provider_slug": "bedrock",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "cacheWriteInputTokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-sonnet-3-7",
+        "aliases": [
+          "claude-sonnet-3.7",
+          "sonnet-3.7",
+          "sonnet-3-7",
+          "claude-3.7-sonnet"
+        ],
+        "name": "Claude Sonnet 3.7",
+        "description": "Anthropic's hybrid reasoning model combining rapid responses with extended thinking. Legacy model - consider using Sonnet 4.5 for new projects.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.3
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 3.75
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 64000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-haiku-3-5",
+        "aliases": [
+          "claude-haiku-3.5",
+          "haiku-3.5",
+          "haiku-3-5",
+          "claude-3.5-haiku"
+        ],
+        "name": "Claude Haiku 3.5",
+        "description": "Anthropic's fast and affordable model from the Claude 3.5 generation. Great for high-throughput tasks requiring quick responses.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.8
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 4
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.08
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 1
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 1.6
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 8000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "claude-haiku-3",
+        "aliases": [
+          "claude-3-haiku",
+          "haiku-3",
+          "claude-haiku"
+        ],
+        "name": "Claude Haiku 3",
+        "description": "Anthropic's original Haiku model - the fastest and most affordable Claude. Best for simple tasks requiring minimal latency.",
+        "author": {
+          "slug": "anthropic",
+          "display_name": "Anthropic"
+        },
+        "providers": {
+          "anthropic": {
+            "provider_slug": "anthropic",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.25
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 1.25
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.03
+                    },
+                    "units": 1000000
+                  },
+                  "write": {
+                    "ephemeral_5m_input_tokens": {
+                      "price": {
+                        "USD": 0.3
+                      },
+                      "units": 1000000
+                    },
+                    "ephemeral_1h_input_tokens": {
+                      "price": {
+                        "USD": 0.5
+                      },
+                      "units": 1000000
+                    }
+                  }
+                }
+              }
+            },
+            "context_window": 200000,
+            "max_output_tokens": 4000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "llama-4-scout",
+        "aliases": [
+          "llama4-scout",
+          "meta-llama-4-scout"
+        ],
+        "name": "Llama 4 Scout",
+        "description": "Meta's latest Llama 4 model with 17B active parameters using mixture-of-experts architecture. Industry-leading performance with multimodal capabilities.",
+        "author": {
+          "slug": "meta",
+          "display_name": "Meta"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.27
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.85
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 131000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "llama-3.3-70b-instruct",
+        "aliases": [
+          "llama-3-3-70b-instruct",
+          "llama33-70b",
+          "meta-llama-3.3-70b"
+        ],
+        "name": "Llama 3.3 70B Instruct",
+        "description": "Meta's powerful 70B parameter model quantized to FP8 for fast inference. Excellent for complex reasoning and multilingual tasks.",
+        "author": {
+          "slug": "meta",
+          "display_name": "Meta"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.29
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 2.25
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 24000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "llama-3.2-3b-instruct",
+        "aliases": [
+          "llama-3-2-3b-instruct",
+          "llama32-3b",
+          "meta-llama-3.2-3b"
+        ],
+        "name": "Llama 3.2 3B Instruct",
+        "description": "Meta's compact 3B parameter model optimized for edge deployment and multilingual dialogue. Great balance of speed and capability.",
+        "author": {
+          "slug": "meta",
+          "display_name": "Meta"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.051
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.34
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 2048,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "llama-3.2-1b-instruct",
+        "aliases": [
+          "llama-3-2-1b-instruct",
+          "llama32-1b",
+          "meta-llama-3.2-1b"
+        ],
+        "name": "Llama 3.2 1B Instruct",
+        "description": "Meta's compact and efficient 1 billion parameter model designed for on-device and edge deployment. Optimized for instruction following with strong performance despite its small size, ideal for resource-constrained environments.",
+        "author": {
+          "slug": "meta",
+          "display_name": "Meta"
+        },
+        "providers": {
+          "huggingface": {
+            "provider_slug": "huggingface",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 131072,
+            "max_output_tokens": 2048,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          },
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.027
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 60000,
+            "max_output_tokens": 2048,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "llama-3.1-8b-instruct",
+        "aliases": [
+          "llama-3-1-8b-instruct",
+          "llama31-8b",
+          "meta-llama-3.1-8b"
+        ],
+        "name": "Llama 3.1 8B Instruct",
+        "description": "Meta's efficient 8B parameter model optimized for multilingual dialogue. Fast inference with great performance for everyday tasks.",
+        "author": {
+          "slug": "meta",
+          "display_name": "Meta"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.15
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.29
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-code-fast-1",
+        "aliases": [
+          "grok-code-fast",
+          "grok-code"
+        ],
+        "name": "Grok Code Fast",
+        "description": "xAI's specialized coding model optimized for fast code generation, completion, and explanation. 256K context window.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 1.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.02
+                    },
+                    "units": 1000000
+                  }
+                }
+              }
+            },
+            "context_window": 256000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4-1-fast-reasoning",
+        "aliases": [
+          "grok-4.1-fast-reasoning",
+          "grok41-fast-reasoning"
+        ],
+        "name": "Grok 4.1 Fast Reasoning",
+        "description": "xAI's latest fast reasoning model with massive 2M token context window. Optimized for speed with reasoning capabilities enabled.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.05
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 2000000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4-1-fast-non-reasoning",
+        "aliases": [
+          "grok-4.1-fast",
+          "grok41-fast"
+        ],
+        "name": "Grok 4.1 Fast",
+        "description": "xAI's latest fast model with massive 2M token context window. Optimized for speed without reasoning overhead for straightforward tasks.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.05
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 2000000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4-0709",
+        "aliases": [
+          "grok4-0709"
+        ],
+        "name": "Grok 4 (0709)",
+        "description": "xAI's Grok 4 model snapshot from July 2025. Premium pricing for maximum capability with 256K context.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.75
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 256000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4",
+        "aliases": [
+          "grok4",
+          "xai-grok-4"
+        ],
+        "name": "Grok 4",
+        "description": "xAI's latest and greatest flagship model, offering unparalleled performance in natural language, math and reasoning - the perfect jack of all trades.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.75
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 256000,
+            "max_output_tokens": 256000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4-fast-reasoning",
+        "aliases": [
+          "grok4-fast-reasoning"
+        ],
+        "name": "Grok 4 Fast Reasoning",
+        "description": "xAI's fast Grok 4 model with reasoning capabilities and massive 2M token context window. Great balance of speed and intelligence.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.05
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 2000000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-4-fast-non-reasoning",
+        "aliases": [
+          "grok4-fast",
+          "grok-4-fast"
+        ],
+        "name": "Grok 4 Fast",
+        "description": "xAI's fast Grok 4 model without reasoning overhead. Massive 2M context window for processing large documents quickly.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.05
+                    },
+                    "units": 1000000
+                  }
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 2000000,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-3",
+        "aliases": [
+          "grok3",
+          "xai-grok-3"
+        ],
+        "name": "Grok 3",
+        "description": "xAI's former flagship reasoning model with strong performance in natural language, math, and coding. Features a 131K context window.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 15
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.75
+                    },
+                    "units": 1000000
+                  }
+                }
+              }
+            },
+            "context_window": 131072,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "grok-3-mini",
+        "aliases": [
+          "grok3-mini",
+          "xai-grok-3-mini"
+        ],
+        "name": "Grok 3 Mini",
+        "description": "xAI's cost-efficient model with reasoning capabilities. Surprisingly outperforms Grok 3 in many benchmarks while costing 90% less.",
+        "author": {
+          "slug": "xai",
+          "display_name": "xAI"
+        },
+        "providers": {
+          "xai": {
+            "provider_slug": "xai",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0.075
+                    },
+                    "units": 1000000
+                  }
+                }
+              }
+            },
+            "context_window": 131072,
+            "max_output_tokens": 131072,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "command-a",
+        "aliases": [
+          "cohere-command-a",
+          "command-a-03-2025"
+        ],
+        "name": "Command A",
+        "description": "Command A is Cohere's most performant model to date, excelling at tool use, agents, retrieval augmented generation (RAG), and multilingual use cases.",
+        "author": {
+          "slug": "cohere",
+          "display_name": "Cohere"
+        },
+        "providers": {
+          "cohere": {
+            "provider_slug": "cohere",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2.5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                },
+                "cache": {
+                  "read": {
+                    "price": {
+                      "USD": 0
+                    },
+                    "units": 1000000
+                  }
+                }
+              }
+            },
+            "context_window": 256000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "codestral",
+        "aliases": [
+          "mistral-codestral",
+          "codestral-latest"
+        ],
+        "name": "Codestral",
+        "description": "Mistral's specialized model for code generation. Optimized for coding tasks including code completion, generation, and explanation.",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "mistral": {
+            "provider_slug": "mistral",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.9
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "pixtral-large",
+        "aliases": [
+          "mistral-pixtral-large",
+          "pixtral-large-latest"
+        ],
+        "name": "Pixtral Large",
+        "description": "Mistral's 124B open-weights multimodal model built on Mistral Large 2. Demonstrates frontier-level image understanding capabilities.",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "mistral": {
+            "provider_slug": "mistral",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 6
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "magistral-medium",
+        "aliases": [
+          "mistral-magistral-medium",
+          "magistral-medium-latest"
+        ],
+        "name": "Magistral Medium",
+        "description": "Mistral's frontier-class multimodal reasoning model",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "mistral": {
+            "provider_slug": "mistral",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 2
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 5
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 30
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 128000,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "mistral-medium",
+        "aliases": [
+          "mistral-medium-latest"
+        ],
+        "name": "Mistral Medium",
+        "description": "Mistral's frontier-class multimodal model released August 2025. Improving tone and performance.",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "mistral": {
+            "provider_slug": "mistral",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.4
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 2
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 30
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "mistral-small-24b",
+        "aliases": [
+          "mistral-small-3.1-24b",
+          "mistral-small-24b-instruct"
+        ],
+        "name": "Mistral Small 24B",
+        "description": "Mistral's efficient 24B model with state-of-the-art vision understanding and 128K context. Great for multimodal tasks and long documents.",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.35
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.56
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "mistral-small",
+        "aliases": [
+          "mistral-small-latest"
+        ],
+        "name": "Mistral Small",
+        "description": "Mistral's efficient model optimized for simple tasks with low latency. Great for classification, customer support, and text generation.",
+        "author": {
+          "slug": "mistral",
+          "display_name": "Mistral"
+        },
+        "providers": {
+          "mistral": {
+            "provider_slug": "mistral",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.1
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 30
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 128000,
+            "max_output_tokens": 32000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gemini-3-pro-preview",
+        "aliases": [
+          "gemini-3-pro",
+          "google-gemini-3-pro-preview"
+        ],
+        "name": "Gemini 3 Pro Preview",
+        "description": "Google's latest model, in preview version.",
+        "author": {
+          "slug": "google",
+          "display_name": "Google"
+        },
+        "providers": {
+          "vertex": {
+            "provider_slug": "vertex",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 4
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 18
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 14
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 1000000,
+            "max_output_tokens": 65536,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gemini-2.5-flash",
+        "aliases": [
+          "gemini-2-5-flash",
+          "google-gemini-2.5-flash"
+        ],
+        "name": "Gemini 2.5 Flash",
+        "description": "Google's fast and cost-effective model with a 1M token context window. Best for high-volume, low-latency tasks and agentic use cases.",
+        "author": {
+          "slug": "google",
+          "display_name": "Google"
+        },
+        "providers": {
+          "vertex": {
+            "provider_slug": "vertex",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.3
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 2.5
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 35
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 1000000,
+            "max_output_tokens": 65536,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gemini-2.5-pro",
+        "aliases": [
+          "gemini-2-5-pro",
+          "google-gemini-2.5-pro"
+        ],
+        "name": "Gemini 2.5 Pro",
+        "description": "Google's most capable model for complex reasoning tasks. Features a 1M token context window and strong performance across benchmarks.",
+        "author": {
+          "slug": "google",
+          "display_name": "Google"
+        },
+        "providers": {
+          "vertex": {
+            "provider_slug": "vertex",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 1.25
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 10
+                  },
+                  "units": 1000000
+                }
+              },
+              "tool_calls": {
+                "web_search": {
+                  "price": {
+                    "USD": 35
+                  },
+                  "units": 1000
+                }
+              }
+            },
+            "context_window": 1000000,
+            "max_output_tokens": 65536,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "gemma-3-12b",
+        "aliases": [
+          "gemma-3-12b-it",
+          "google-gemma-3-12b"
+        ],
+        "name": "Gemma 3 12B",
+        "description": "Google's lightweight open model well-suited for text generation and image understanding. Supports LoRA fine-tuning with 128K context.",
+        "author": {
+          "slug": "google",
+          "display_name": "Google"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.35
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.56
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 80000,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "deepseek-r1-distill-32b",
+        "aliases": [
+          "deepseek-r1-distill",
+          "deepseek-r1-distill-qwen-32b"
+        ],
+        "name": "DeepSeek R1 Distill 32B",
+        "description": "DeepSeek's reasoning model distilled from R1 based on Qwen2.5. Outperforms OpenAI o1-mini across various benchmarks with state-of-the-art dense model results.",
+        "author": {
+          "slug": "deepseek",
+          "display_name": "DeepSeek"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.5
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 4.88
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 80000,
+            "max_output_tokens": 16384,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "qwen3-30b",
+        "aliases": [
+          "qwen3-30b-a3b",
+          "alibaba-qwen3-30b"
+        ],
+        "name": "Qwen3 30B",
+        "description": "Alibaba's Qwen3 model with groundbreaking advancements in reasoning and instruction-following. Excellent for complex tasks and coding.",
+        "author": {
+          "slug": "alibaba",
+          "display_name": "Alibaba Cloud"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.051
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.34
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 32768,
+            "max_output_tokens": 8192,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "qwq-32b",
+        "aliases": [
+          "qwq",
+          "alibaba-qwq-32b"
+        ],
+        "name": "QwQ 32B",
+        "description": "Alibaba's QwQ reasoning model optimized for analytical tasks. Strong performance on math, coding, and logical reasoning benchmarks.",
+        "author": {
+          "slug": "alibaba",
+          "display_name": "Alibaba Cloud"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.66
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 1
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 24000,
+            "max_output_tokens": 16384,
+            "supports": {
+              "reasoning": true,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "ibm-granite-micro",
+        "aliases": [
+          "granite-micro",
+          "granite-4.0-h-micro"
+        ],
+        "name": "IBM Granite Micro",
+        "description": "IBM's ultra-efficient micro model. Small but mighty - perfect for simple tasks requiring minimal latency and cost.",
+        "author": {
+          "slug": "ibm",
+          "display_name": "IBM"
+        },
+        "providers": {
+          "cloudflare": {
+            "provider_slug": "cloudflare",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.017
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.11
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 131000,
+            "max_output_tokens": 4096,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": true,
+                "web_search": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "slug": "nova-lite",
+        "aliases": [
+          "amazon-nova-lite",
+          "nova-lite-v1"
+        ],
+        "name": "Amazon Nova Lite",
+        "description": "Amazon's multimodal model for processing images, video, and text. Can analyze multiple images and up to 30 minutes of video with 300K context.",
+        "author": {
+          "slug": "amazon",
+          "display_name": "Amazon"
+        },
+        "providers": {
+          "bedrock": {
+            "provider_slug": "bedrock",
+            "pricing": {
+              "tokens": {
+                "input": {
+                  "price": {
+                    "USD": 0.06
+                  },
+                  "units": 1000000
+                },
+                "output": {
+                  "price": {
+                    "USD": 0.24
+                  },
+                  "units": 1000000
+                }
+              }
+            },
+            "context_window": 300000,
+            "max_output_tokens": 5000,
+            "supports": {
+              "reasoning": false,
+              "streaming": true,
+              "temperature": true,
+              "tools": {
+                "function_calling": false,
+                "web_search": false
+              }
+            }
+          }
+        }
+      }
+    ],
+    "usage": null
+  },
+  {
+    "timestamp": "2026-02-14T20:58:15Z",
+    "latency_ms": 2442,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Explain how a CPU cache works in 2-3 sentences.",
+      "max_output_tokens": 200
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "a518b351-a91b-47f5-91e7-c415598eee50",
+      "object": "response",
+      "created_at": 1771102690,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "2e6228fd-be9d-40a1-a60b-ac550ef2d5e0",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "A CPU cache is a small, high-speed memory located close to the processor that stores frequently accessed data and instructions, reducing the time it takes for the CPU to access this information from main memory (RAM). When the CPU needs data, it first checks the cache\u2014if the data is found (a cache hit), it is retrieved quickly; if not (a cache miss), the data is fetched from slower main memory and then stored in the cache for future use. This process greatly improves overall processing speed and efficiency.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 20,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 104,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 124
+      }
+    },
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 104,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 124
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:19Z",
+    "latency_ms": 3638,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "anthropic/claude-sonnet-4-5",
+      "input": "Explain how a CPU cache works in 2-3 sentences.",
+      "max_output_tokens": 200
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "af1b5177-1541-4e74-8fe7-0f1b321d6aba",
+      "object": "response",
+      "created_at": 1771102696,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "anthropic/claude-sonnet-4-5",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "67fa063a-4735-4dac-b9d0-e71aeed2e92f",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "A CPU cache is a small, ultra-fast memory located on or near the processor that stores copies of frequently accessed data from main RAM. When the CPU needs data, it first checks the cache (which is much faster than RAM), and if found there (a \"cache hit\"), it avoids the slower trip to main memory. Modern CPUs typically have multiple cache levels (L1, L2, L3) with L1 being the smallest and fastest, creating a hierarchy that balances speed and storage capacity.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 22,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 109,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 131
+      }
+    },
+    "usage": {
+      "input_tokens": 22,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 131
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:20Z",
+    "latency_ms": 1437,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 80,
+      "temperature": 0.0
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "d7c13e51-793f-43b1-a1db-afa3facf4cb8",
+      "object": "response",
+      "created_at": 1771102696,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "temperature": 0,
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "4163c5bc-c08d-453b-bacf-e29698ce94d4",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "At midnight, the curious cat tiptoed across the rooftop, chasing the silver moonbeam that danced just out of reach.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 26,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 43
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 26,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 43
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:22Z",
+    "latency_ms": 1524,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 80,
+      "temperature": 0.7
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "5ef4efbd-a387-43de-890e-2afc2b323708",
+      "object": "response",
+      "created_at": 1771102697,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "temperature": 0.7,
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "dccfe8a9-1eb9-4780-8846-2902f31a88ae",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "At midnight, the curious cat tiptoed across the piano keys, composing a haunting melody that echoed through the silent house.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 26,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 43
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 26,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 43
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:23Z",
+    "latency_ms": 1488,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 80,
+      "temperature": 1.5
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "8e024322-c439-4739-9b65-773ed6e55abd",
+      "object": "response",
+      "created_at": 1771102699,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "temperature": 1.5,
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "4e0df9fc-43e4-427c-9c64-9f7993f4bedd",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "Slinking through the moonlit garden, the mischievous cat carried a twinkling firefly in its gentle mouth, pride gleaming in its green eyes.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 35,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 35,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 52
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:25Z",
+    "latency_ms": 1506,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 80,
+      "top_p": 0.1
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "396ba3d8-2376-4e0d-b00e-fbb13ef988cc",
+      "object": "response",
+      "created_at": 1771102701,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "ac0f1097-ccbf-493c-8f62-795ba0b90dde",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "At midnight, the curious cat tiptoed across the rooftop, chasing moonbeams and secrets only she could see.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 25,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 42
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 25,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 42
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:26Z",
+    "latency_ms": 1669,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 80,
+      "top_p": 0.9
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "bc678459-caa8-422b-9590-dff036fd6d97",
+      "object": "response",
+      "created_at": 1771102702,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "79abab5d-3d18-4d8d-b73c-731dd5fcc636",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "At midnight, the curious cat tiptoed across the rooftop, chasing moonbeams and secrets only she could see.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 25,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 42
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 25,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 42
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:28Z",
+    "latency_ms": 1348,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 50
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "26a8b5ce-09dd-4bc6-b931-6ac3928305ae",
+      "object": "response",
+      "created_at": 1771102704,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "fba39de9-84e7-456b-be8c-bf746fc22583",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "With a single, graceful leap, the mischievous cat claimed the highest bookshelf as her new throne, surveying her kingdom with regal indifference.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 47
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 30,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 47
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:30Z",
+    "latency_ms": 2301,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Write a one-sentence story about a cat.",
+      "max_output_tokens": 500
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "abc2bdc1-641a-49d0-8d14-c65e5701b0b4",
+      "object": "response",
+      "created_at": 1771102705,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "477dfb2e-4117-4f48-b0f6-88b2dc8e3f96",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "Whiskers, the adventurous cat, tiptoed across the rooftop at dawn, chasing the first golden ray of sunlight as if it were a fluttering butterfly.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 17,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 34,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      }
+    },
+    "usage": {
+      "input_tokens": 17,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 51
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:31Z",
+    "latency_ms": 1312,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant. Be concise."
+        },
+        {
+          "role": "user",
+          "content": "What is 2+2?"
+        },
+        {
+          "role": "assistant",
+          "content": "2+2 is 4."
+        },
+        {
+          "role": "user",
+          "content": "What was the number I first asked about?"
+        }
+      ],
+      "max_output_tokens": 100
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "c2e58bf4-ed74-4993-9fec-2d5f00f95651",
+      "object": "response",
+      "created_at": 1771102707,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "d4e8b67c-9b9e-49f8-89d9-5cd2c0c12dcc",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "You first asked about the number 2.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      }
+    },
+    "usage": {
+      "input_tokens": 51,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 10,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 61
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:33Z",
+    "latency_ms": 1610,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "anthropic/claude-sonnet-4-5",
+      "input": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant. Be concise."
+        },
+        {
+          "role": "user",
+          "content": "What is 2+2?"
+        },
+        {
+          "role": "assistant",
+          "content": "2+2 is 4."
+        },
+        {
+          "role": "user",
+          "content": "What was the number I first asked about?"
+        }
+      ],
+      "max_output_tokens": 100
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "5d60880b-708b-46bd-b0f0-9064da74e866",
+      "object": "response",
+      "created_at": 1771102710,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "anthropic/claude-sonnet-4-5",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "a141b3d5-584e-439f-a7f8-0257615a4c04",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "You first asked about 2+2.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 60
+      }
+    },
+    "usage": {
+      "input_tokens": 48,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 12,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 60
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:34Z",
+    "latency_ms": 1003,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Count from 1 to 5, one number per line.",
+      "max_output_tokens": 100
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "c5e9269b-3b1a-4101-9364-c2859b6272ff",
+      "object": "response",
+      "created_at": 1771102710,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "d4e2228d-e978-478c-bfc0-842a2b9493fd",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "1  \n2  \n3  \n4  \n5",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 20,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 30
+      }
+    },
+    "usage": {
+      "input_tokens": 20,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 10,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 30
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:35Z",
+    "latency_ms": 767,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Count from 1 to 5, one number per line.",
+      "stream": true,
+      "max_output_tokens": 100
+    },
+    "response_status": 200,
+    "response_body": "(streamed)",
+    "usage": null,
+    "stream_metadata": {
+      "first_token_ms": null,
+      "total_ms": 767
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:36Z",
+    "latency_ms": 1286,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "What is 47 * 89? Use the calculator.",
+      "max_output_tokens": 200,
+      "tools": [
+        {
+          "type": "function",
+          "name": "calculate",
+          "description": "Perform a mathematical calculation.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "expression": {
+                "type": "string",
+                "description": "Math expression e.g. 47 * 89"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "359de7a1-774d-4cb5-805d-0dfca145c948",
+      "object": "response",
+      "created_at": 1771102712,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "function_call",
+          "call_id": "call_90VDwYmLOSvDIkPFN73F1lsD",
+          "name": "calculate",
+          "arguments": "{\"expression\":\"47 * 89\"}",
+          "id": "a21d54d6-9ea1-446a-b6e3-bc96605b1714",
+          "status": "completed"
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 59,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 76
+      }
+    },
+    "usage": {
+      "input_tokens": 59,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 17,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 76
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:38Z",
+    "latency_ms": 1845,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": [
+        {
+          "role": "user",
+          "content": "What is 47 * 89? Use the calculator."
+        },
+        {
+          "type": "function_call",
+          "call_id": "call_90VDwYmLOSvDIkPFN73F1lsD",
+          "name": "calculate",
+          "arguments": "{\"expression\":\"47 * 89\"}",
+          "id": "a21d54d6-9ea1-446a-b6e3-bc96605b1714",
+          "status": "completed"
+        },
+        {
+          "type": "function_call_output",
+          "call_id": "call_90VDwYmLOSvDIkPFN73F1lsD",
+          "output": "4183"
+        }
+      ],
+      "max_output_tokens": 200,
+      "tools": [
+        {
+          "type": "function",
+          "name": "calculate",
+          "description": "Perform a mathematical calculation.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "expression": {
+                "type": "string",
+                "description": "Math expression e.g. 47 * 89"
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "e296fc26-a36b-48b6-b560-b48d2ed9bcc6",
+      "object": "response",
+      "created_at": 1771102713,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "openai/gpt-4.1",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "bc81d896-e49e-4f6b-bb85-d6a28f449096",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "47 multiplied by 89 is 4,183.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 82,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 95
+      }
+    },
+    "usage": {
+      "input_tokens": 82,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 13,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 95
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:39Z",
+    "latency_ms": 1456,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "auto",
+      "input": "What is the capital of France? One sentence.",
+      "max_output_tokens": 100,
+      "routing": {
+        "strategy": "min",
+        "metric": "cost"
+      }
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "e8c1af1a-aa27-41af-a050-22cc93317abc",
+      "object": "response",
+      "created_at": 1771102716,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "cloudflare/llama-3.2-3b-instruct",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "e8cae2c8-ce37-43c1-aabb-bf4509133baa",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "{\"name\": \"wikipedia.summary\", \"parameters\": {\"action\": \"query\", \"titles\": \"Paris\", \"format\": \"json\"}}",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 114,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 144
+      }
+    },
+    "usage": {
+      "input_tokens": 114,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 30,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 144
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:44Z",
+    "latency_ms": 4226,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "auto",
+      "input": "What is the capital of France? One sentence.",
+      "max_output_tokens": 100,
+      "routing": {
+        "strategy": "max",
+        "metric": "performance"
+      }
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "b7d321df-9ec0-4039-bf13-2bd296ea9e71",
+      "object": "response",
+      "created_at": 1771102717679,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "vertex/gemini-2.5-pro",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "f8ca178e-3150-43b2-8523-14ed61fde4e2",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "The capital of France is Paris.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 10,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 242,
+        "output_tokens_details": {
+          "reasoning_tokens": 235
+        },
+        "total_tokens": 252
+      }
+    },
+    "usage": {
+      "input_tokens": 10,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 242,
+      "output_tokens_details": {
+        "reasoning_tokens": 235
+      },
+      "total_tokens": 252
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:45Z",
+    "latency_ms": 1309,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "auto",
+      "input": "What is the capital of France? One sentence.",
+      "max_output_tokens": 100,
+      "routing": {
+        "strategy": "min",
+        "metric": "avg_latency"
+      }
+    },
+    "response_status": 200,
+    "response_body": {
+      "id": "473bd11e-47e7-4b90-ab63-0c18b2d6475f",
+      "object": "response",
+      "created_at": 1771102722,
+      "status": "completed",
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "model": "cloudflare/llama-4-scout",
+      "output": [
+        {
+          "type": "message",
+          "role": "assistant",
+          "id": "014b4e7f-2046-4940-aff6-e6f43a5f8b95",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "The capital of France is Paris.",
+              "annotations": []
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "usage": {
+        "input_tokens": 196,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 204
+      }
+    },
+    "usage": {
+      "input_tokens": 196,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 8,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 204
+    }
+  },
+  {
+    "timestamp": "2026-02-14T20:58:45Z",
+    "latency_ms": 420,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "invalid-model-xyz",
+      "input": "Hi"
+    },
+    "response_status": 400,
+    "response_body": {
+      "error": "Bad Request",
+      "message": "body/model Invalid input"
+    },
+    "usage": null
+  },
+  {
+    "timestamp": "2026-02-14T20:58:46Z",
+    "latency_ms": 415,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": ""
+    },
+    "response_status": 400,
+    "response_body": {
+      "error": "Bad Request",
+      "message": "body/input Too small: expected string to have >=1 characters"
+    },
+    "usage": null
+  },
+  {
+    "timestamp": "2026-02-14T20:58:46Z",
+    "latency_ms": 415,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "openai/gpt-4.1",
+      "input": "Hi",
+      "max_output_tokens": 10,
+      "temperature": 5.0
+    },
+    "response_status": 400,
+    "response_body": {
+      "error": "Bad Request",
+      "message": "body/temperature Too big: expected number to be <=2"
+    },
+    "usage": null
+  },
+  {
+    "timestamp": "2026-02-14T20:58:46Z",
+    "latency_ms": 417,
+    "method": "POST",
+    "url": "https://api.concentrate.ai/v1/responses",
+    "request": {
+      "model": "anthropic/claude-sonnet-4-5",
+      "input": [
+        {
+          "role": "system",
+          "content": "You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. You are a helpful assistant. ",
+          "cache_control": {
+            "type": "ephemeral",
+            "ttl": "5m"
+          }
+        },
+        {
+          "role": "user",
+          "content": "Say hello in one word."
+        }
+      ],
+      "max_output_tokens": 20
+    },
+    "response_status": 400,
+    "response_body": {
+      "error": "Bad Request",
+      "message": "body/input Invalid input"
+    },
+    "usage": null
+  }
+]
